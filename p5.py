@@ -6,9 +6,10 @@ def f(first_letter, last_letter):
 
     with open('data.txt', 'r', encoding='utf-8') as file:
         content = file.read()
+        words = content.split()
         counter = 0
-        for word in file:
-            if word.startswith(first_letter) == True and word.endswith(last_letter) == True:
+        for word in words:
+            if word.startswith(first_letter) and word.endswith(last_letter):
                 counter += 1
 
         return counter
